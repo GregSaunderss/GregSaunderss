@@ -19,11 +19,10 @@ they/them<br>
 <details><summary>
 $$\color{#5b689c}{\text{FANDOMS :}} $$ </summary><br>
 DC<br>
-RDR<br>
-LMK<br>
 MARVEL<br>
-(X-MEN specifically)<br>
-HAIKYUU<br>
+  (X-men Specifically)<br>
+RDR2<br>
+LMK<br>
 </details>
 </td></tr>
 <!--1st row middle-->
