@@ -36,7 +36,10 @@ basic DNI, Jayroy,<br>under 16 IWC<br><br>
 <td align="center">
 <details><summary>
 $$\color{#5b689c}{\text{OTHER :}} $$ </summary><br>
-
+C+H + INT freely<br> 
+Wisp me pony ideas! i love making them but im running out of ideas<br> 
+you'll usually see me playing as Banshee or Green Arrow<br>
+</details>
 </td></tr>
 <!--1st row low-->
 <tr><td align="center">
