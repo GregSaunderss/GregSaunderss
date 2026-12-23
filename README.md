@@ -34,8 +34,9 @@ basic DNI, Jayroy,<br>under 16 IWC<br><br>
 </td>
 <!--3rd row middle-->
 <td align="center">
+<details><summary>
+$$\color{#5b689c}{\text{OTHER :}} $$ </summary><br>
 
-$$\color{#5b689c}{\text{PLACEHOLDER idk :}} $$
 </td></tr>
 <!--1st row low-->
 <tr><td align="center">
